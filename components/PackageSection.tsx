@@ -35,7 +35,6 @@ const PackageSection: React.FC<PackageSectionProps> = ({ onOpenPackage }) => {
                 alt={pkg.title} 
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="absolute top-5 right-5 bg-white/95 backdrop-blur-md text-slate-900 px-4 py-1.5 rounded-full text-xs font-black shadow-lg">
                 {pkg.duration}
               </div>
@@ -55,10 +54,10 @@ const PackageSection: React.FC<PackageSectionProps> = ({ onOpenPackage }) => {
                   </div>
                   <button 
                     onClick={() => onOpenPackage(pkg)}
-                    className="bg-blue-600 text-white px-4 py-2.5 rounded-xl hover:bg-blue-700 hover:scale-110 transition-all duration-300 text-[10px] font-black uppercase tracking-wider shadow-lg active:scale-95 flex items-center gap-1.5"
+                    className="group/btn bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 hover:scale-105 transition-all duration-300 text-xs font-black uppercase tracking-wider shadow-lg active:scale-95 flex items-center gap-2"
                   >
-                    View Details
-                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                    <span className="transition-transform duration-300 group-hover/btn:scale-110">View Details</span>
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
                   </button>
                 </div>
               </div>

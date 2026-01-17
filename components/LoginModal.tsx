@@ -40,8 +40,9 @@ const LoginModal: React.FC<LoginModalProps> = ({ onClose }) => {
           </div>
           <h2 className="text-3xl font-black tracking-tighter mb-2">Way2GoHolidays</h2>
           <div className="inline-block bg-white/10 backdrop-blur-md px-4 py-1 rounded-full border border-white/20">
-            <p className="text-[10px] font-black uppercase tracking-[0.2em] opacity-90 tracking-widest">Free for Everyone</p>
+            <p className="text-[10px] font-black uppercase tracking-[0.2em] opacity-90">100% Free Access</p>
           </div>
+          <p className="mt-4 text-blue-100 text-xs font-medium">Join our elite community for premium travel deals.</p>
         </div>
 
         {/* Method Toggle */}
@@ -155,9 +156,9 @@ const LoginModal: React.FC<LoginModalProps> = ({ onClose }) => {
           <div className="space-y-4">
             <button 
               type="submit"
-              className="w-full bg-blue-700 text-white py-5 rounded-[2rem] font-black text-base uppercase tracking-[0.2em] shadow-2xl shadow-blue-200 hover:bg-blue-800 transition-all active:scale-[0.98] animate-glow-pulse"
+              className="w-full bg-[#1148CB] text-white py-5 rounded-full font-black text-xl uppercase tracking-[0.2em] shadow-2xl transition-all hover:brightness-110 active:scale-[0.98] animate-wave-out"
             >
-              {isRegister ? 'Join Free Today' : 'Enter Dashboard'}
+              {isRegister ? 'SIGN UP' : 'SIGN IN'}
             </button>
           </div>
 
